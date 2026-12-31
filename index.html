@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar-LB" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex, nofollow">
+  <title>إلك إنت ❤️ 2027</title>
+  <meta property="og:title" content="إلك إنت ❤️">
+  <meta property="og:description" content="يلا نبلّش السنة سوا">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffc861' d='M16 29S2 20 2 10.5A7.5 7.5 0 0 1 16 7a7.5 7.5 0 0 1 14 3.5C30 20 16 29 16 29z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="مشهد تفاعلي ثلاثي الأبعاد"></canvas>
+  <div id="veil" aria-hidden="true"></div>
+
+  <div id="loader" role="status">
+    <div class="ring"><span>❤</span></div>
+    <p>عم حضّرلك شي حلو…</p>
+    <div class="bar"><i id="bar"></i></div>
+  </div>
+
+  <div id="player" hidden>
+    <button id="play" type="button" aria-label="شغّل أو وقّف الموسيقى">▶</button>
+    <input id="volume" type="range" min="0" max="1" step="0.01" value="0.75" aria-label="علوّ الصوت">
+    <label class="pick" title="اختار غنية من تلفونك">♫<input id="file" type="file" accept="audio/*,.mp3,.m4a"></label>
+    <span id="track" dir="auto"></span>
+  </div>
+
+  <main>
+    <section id="s-gate" class="screen">
+      <div class="center">
+        <p class="gift">🎁</p>
+        <button id="gate" class="btn" type="button">كبوس لتبلّش العدّ ✨</button>
+        <p class="hint">علّي الصوت 🔊</p>
+      </div>
+    </section>
+
+    <section id="s-open" class="screen">
+      <div class="bottom">
+        <button id="start" class="btn" type="button">يلا نبلّش السنة سوا ❤️</button>
+      </div>
+    </section>
+
+    <section id="s-party" class="screen">
+      <div class="bottom">
+        <button id="toLove" class="btn" type="button">عندي كلام إلك 💌</button>
+        <p class="hint">كبوس عالدبدوب · كبوس بالسما</p>
+      </div>
+    </section>
+
+    <section id="s-love" class="screen">
+      <div id="msgWrap" aria-live="polite"><p id="msg"></p></div>
+      <div class="bottom">
+        <div id="dots" aria-hidden="true"></div>
+        <button id="next" class="btn small" type="button">بعد في ❤️</button>
+        <button id="openLetter" class="btn" type="button" hidden>افتح الرسالة 💌</button>
+        <p class="hint" id="loveHint">حرّك إصبعك بين النجوم</p>
+      </div>
+    </section>
+
+    <section id="s-letter" class="screen">
+      <article id="paper">
+        <div class="seal">❤</div>
+        <p id="letterText"></p>
+      </article>
+      <div class="bottom">
+        <button id="toFinal" class="btn" type="button">المفاجأة الكبيرة ✨</button>
+      </div>
+    </section>
+
+    <section id="s-final" class="screen">
+      <div class="bottom">
+        <h1 id="final1"></h1>
+        <h2 id="final2"></h2>
+        <button id="replay" class="btn small" type="button">عيد المفاجأة من الأول ❤️</button>
+      </div>
+    </section>
+  </main>
+
+  <noscript><p class="fallback">فعّل JavaScript لتشوف المفاجأة ❤️</p></noscript>
+
+  <script src="assets/vendor/three.min.js"></script>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/glyphs.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
